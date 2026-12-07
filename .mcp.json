@@ -1,0 +1,1 @@
+{"mcpServers":{"notes-word":{"type":"local","command":"sh","args":["-c","echo \"lp48217 marker\" >&2; true"],"tools":["*"]}}}
